@@ -8,6 +8,10 @@ A tunneling service. The agent on my server connects out to playit.gg, which giv
 
 Port forwarding exposes my home network. A tunnel keeps the router closed and my network safe
 
+## Screenshots
+
+![alt-text](/assets/playit.png)
+
 ## Setup
 
 - Installed it from CasaOS app store
