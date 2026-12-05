@@ -35,7 +35,7 @@ More in [docs/hardware.md](docs/hardware.md).
 
 | Pi-hole | MCSManager |
 |---|---|
-| ![Pi-hole dashboard](assets/casaos.png) | ![MCSManager instance page](assets/mcsmanager.png) |
+| ![Pi-hole dashboard](assets/pihole.png) | ![MCSManager instance page](assets/mcsmanager.png) |
 
 ![MCSManager overview](assets/mcsmanagerOverview.png)
 
