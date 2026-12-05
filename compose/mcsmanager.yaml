@@ -1,0 +1,83 @@
+name: beautiful_jeanie
+services:
+  daemon:
+    cpu_shares: 90
+    command: []
+    container_name: mcsm-daemon
+    deploy:
+      resources:
+        limits:
+          memory: 15393M
+    environment:
+      - MCSM_DOCKER_WORKSPACE_PATH=/var/mcsmanager/daemon/data/InstanceData
+    hostname: mcsm-daemon
+    image: githubyumao/mcsmanager-daemon:latest
+    labels:
+      icon: https://i.pinimg.com/originals/36/ce/e4/36cee4e319e84e1640c5ae60ac1fda13.png?nii=t
+    ports:
+      - target: 24444
+        published: "24444"
+        protocol: tcp
+    privileged: true
+    restart: unless-stopped
+    volumes:
+      - type: bind
+        source: /etc/localtime
+        target: /etc/localtime
+      - type: bind
+        source: /var/mcsmanager/daemon/data
+        target: /opt/mcsmanager/daemon/data
+      - type: bind
+        source: /var/mcsmanager/daemon/logs
+        target: /opt/mcsmanager/daemon/logs
+      - type: bind
+        source: /var/run/docker.sock
+        target: /var/run/docker.sock
+    devices: []
+    cap_add: []
+    network_mode: host
+  web:
+    cpu_shares: 90
+    command: []
+    container_name: mcsm-web
+    deploy:
+      resources:
+        limits:
+          memory: 15393M
+    hostname: mcsm-web
+    image: githubyumao/mcsmanager-web:latest
+    labels:
+      icon: https://i.pinimg.com/originals/36/ce/e4/36cee4e319e84e1640c5ae60ac1fda13.png?nii=t
+    ports:
+      - target: 23333
+        published: "23333"
+        protocol: tcp
+    restart: unless-stopped
+    volumes:
+      - type: bind
+        source: /etc/localtime
+        target: /etc/localtime
+      - type: bind
+        source: /var/mcsmanager/web/data
+        target: /opt/mcsmanager/web/data
+      - type: bind
+        source: /var/mcsmanager/web/logs
+        target: /opt/mcsmanager/web/logs
+    devices: []
+    cap_add: []
+    environment: []
+    network_mode: host
+    privileged: false
+x-casaos:
+  author: self
+  category: self
+  hostname: ""
+  icon: https://i.pinimg.com/originals/36/ce/e4/36cee4e319e84e1640c5ae60ac1fda13.png?nii=t
+  index: /
+  is_uncontrolled: false
+  port_map: "23333"
+  scheme: http
+  store_app_id: mcsmanager
+  title:
+    custom: Server Panel
+    en_us: web
