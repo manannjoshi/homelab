@@ -7,6 +7,10 @@ A mesh VPN that lets me connect to my server even when im in college or out
 
 It lets me reach the server and its dashboards from anywhere without port forwarding.
 
+## Screenshots
+
+![alt-text](/assets/tailscale.png)
+
 ## Setup
 
 - Installed it from casa os app store

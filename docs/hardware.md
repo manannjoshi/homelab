@@ -7,6 +7,8 @@
 | Storage | 240 GB SSD |
 | OS | Ubuntu 26.04.1 LTS and CasaOS for the dashboard |
 
+![alt-text](/assets/fastfetch.png)
+
 ## Why this machine
 
 This was my old pc and was just sitting eating dust anyway so I thought why not make it into a learning experience, that would be cool.
