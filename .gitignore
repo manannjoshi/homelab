@@ -1,0 +1,23 @@
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.secret
+
+# App data and logs (can contain passwords and personal data)
+data/
+logs/
+*.log
+
+# Backups and archives
+*.bak
+*.zip
+*.tar.gz
+
+# OS and editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
